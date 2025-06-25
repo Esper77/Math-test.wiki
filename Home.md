@@ -4,4 +4,4 @@
 - [Maria Palekhova](https://github.com/Mariaplk)
 
 ##Документы
-[Диаграмма классов (сервер + клиент)](https://github.com/Esper77/Tetra/wiki/Диаграмма-классов-для-сервера-и-клиента)
+- [Диаграмма классов (сервер + клиент)](https://github.com/Esper77/Tetra/wiki/Диаграмма-классов-для-сервера-и-клиента)
